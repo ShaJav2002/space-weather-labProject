@@ -1,0 +1,38 @@
+{
+  "MLP": {
+    "file": "baselines/MLP_best.keras",
+    "framework": "Keras / PyTorch",
+    "parameters": 3137,
+    "size_mb": 0.060737,
+    "best_validation_epoch": 20,
+    "best_validation_loss": 225.51779174804688,
+    "epochs_run": 20
+  },
+  "CNN": {
+    "file": "baselines/CNN_best.keras",
+    "framework": "Keras / PyTorch",
+    "parameters": 449,
+    "size_mb": 0.028648,
+    "best_validation_epoch": 20,
+    "best_validation_loss": 230.0531005859375,
+    "epochs_run": 20
+  },
+  "GRU": {
+    "file": "baselines/GRU_best.keras",
+    "framework": "Keras / PyTorch",
+    "parameters": 3681,
+    "size_mb": 0.06836,
+    "best_validation_epoch": 20,
+    "best_validation_loss": 210.33531188964844,
+    "epochs_run": 20
+  },
+  "LSTM": {
+    "file": "baselines/LSTM_best.keras",
+    "framework": "Keras / PyTorch",
+    "parameters": 4769,
+    "size_mb": 0.081423,
+    "best_validation_epoch": 20,
+    "best_validation_loss": 223.01722717285156,
+    "epochs_run": 20
+  }
+}

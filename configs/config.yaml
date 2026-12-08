@@ -1,0 +1,12 @@
+seed: 42
+train_fraction: 0.70
+validation_fraction: 0.15
+lookback_hours: 24
+lead_hours: 6
+epochs: 20
+patience: 4
+batch_size: 128
+learning_rate: 0.001
+raw_data: data/omni2_2015.dat
+models_dir: saved_models
+experiments_dir: experiments
