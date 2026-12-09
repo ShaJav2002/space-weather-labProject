@@ -1,4 +1,4 @@
-# Part 2 — Assignment 3 | Six-hour Dst forecast
+# Deep Learning Pipeline to Predict Geomagnetic Storm Intensity
 
 Open this folder in VS Code. The repository matches the Week 1 layout in the supplied assignment statement. Use Python 3.12.
 
@@ -21,7 +21,7 @@ The final command loads a bundled baseline and predicts one held-out sample. For
 | 1. Literature and problem | research/literature.md |
 | 2. Cleaning, windows and chronological split | src/data_pipeline.py, configs/config.yaml, saved_models/preprocessors |
 | 3. Four models, weights and validation epochs | src/baselines, saved_models/baselines, saved_models/weights_manifest.json |
-| 4. Metrics, plots and gap | src/metrics.py, experiments, AIC380_Lab3_Part2_Report.pdf |
+| 4. Metrics, plots and gap | src/metrics.py, experiments, Geomagnetic_Storm_DL_Report.pdf |
 
 The NASA OMNI2 file is bundled at data/omni2_2015.dat. The train command uses all four models and the same chronological split. The limit is 20 epochs with patience 4. Early stopping can finish a model sooner. The checkpoint with the lowest validation loss is reloaded before final test scoring.
 
