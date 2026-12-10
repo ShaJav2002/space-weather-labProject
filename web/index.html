@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dst Observatory | Space Weather</title>
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/dashboard.js" defer></script>
+</head>
+<body>
+<header><a class="brand" href="#"><span class="orbit" aria-hidden="true"></span>DST OBSERVATORY</a><nav><a href="#forecast">Forecast</a><a href="#benchmark">Benchmarks</a><a href="#ablation">Ablations</a></nav><span class="tag">NASA OMNI2 · 2015 Archive</span></header>
+<main>
+<section class="hero">
+<div class="hero-text"><p class="eyebrow">SPACE WEATHER / AIC380 LAB 04</p><h1>Geomagnetic<br>Outlook<span>.</span></h1><p>Six-hour Dst forecasts from solar wind and Earth's magnetic history.</p><a class="primary" href="#forecast">Open forecast console <span aria-hidden="true">↘</span></a></div>
+<div class="coordinates"><span>EARTH MAGNETOSPHERE</span><span>HISTORICAL REPLAY</span></div>
+</section>
+<section class="stats" aria-label="Experiment overview">
+<div><small>FORECAST LEAD</small><strong>6 <em>hours</em></strong></div><div><small>INPUT WINDOW</small><strong>24 <em>hours</em></strong></div><div><small>TEST WINDOWS</small><strong id="count">—</strong></div><div><small>PROPOSED TEST MAE</small><strong id="mae">—</strong></div>
+</section>
+<div class="grid" id="forecast">
+<section class="panel timeline"><p class="eyebrow">HELD-OUT TEST SET</p><h2>Dst timeline</h2><div class="controls"><label>Model <select id="model"><option>Proposed</option><option>MLP</option><option>CNN</option><option>GRU</option><option>LSTM</option><option>Persistence</option></select></label><label>Window <select id="period"><option value="first">First 96 samples</option><option value="storm">Strongest disturbance</option></select></label></div><div class="legend"><span>Measured</span><span>Predicted</span></div><canvas id="chart" aria-label="Historical Dst measured and predicted, in nT" role="img"></canvas><p id="point" class="muted" aria-live="polite"></p></section>
+<section class="panel"><p class="eyebrow">INFERENCE</p><h2>Forecast console</h2><form id="forecast-form"><label class="file">CSV input, optional<input id="csv" type="file" accept=".csv,text/csv"></label><p class="muted">24 hourly rows, oldest first.<br><code>speed, density, bz, dst</code></p><div class="actions"><button class="primary" type="submit">Run forecast</button><a href="/api/sample">Example CSV</a></div></form><p id="message" role="status"></p><div id="result" hidden><div class="reading" id="reading"></div><p id="interval" class="muted"></p><h3>Feature contributions</h3><p id="reference" class="muted"></p><div id="attribution"></div></div></section>
+</div>
+<section class="panel" id="benchmark"><p class="eyebrow">SAME LOCKED SPLIT</p><h2>Model benchmarks</h2><div id="comparison"></div></section>
+<section class="panel" id="ablation"><p class="eyebrow">CONTROLLED EXPERIMENTS</p><h2>Ablation study</h2><p class="muted">Each variant removes one component. A positive delta means MAE rose.</p><div id="ablations"></div></section>
+<section class="panel" id="failures"><p class="eyebrow">ERROR ANALYSIS</p><h2>Five largest forecast misses</h2><div id="errors"></div></section>
+<p id="data-error" role="alert"></p>
+</main><footer>Dst Observatory · Academic project · Historical NASA OMNI2 data</footer>
+</body></html>

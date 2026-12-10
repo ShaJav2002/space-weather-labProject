@@ -34,5 +34,14 @@
     "best_validation_epoch": 20,
     "best_validation_loss": 223.01722717285156,
     "epochs_run": 20
+  },
+  "Proposed": {
+    "file": "proposed/best_model.keras",
+    "framework": "Keras / PyTorch",
+    "parameters": 3253,
+    "size_mb": 0.07964,
+    "best_validation_epoch": 19,
+    "best_validation_loss": 235.83470153808594,
+    "epochs_run": 20
   }
 }
